@@ -1,0 +1,49 @@
+this page is subject to change as i find more stuff for this file
+
+there is 374144419156711147060143317175368453031918731001855 possible settings for every line
+and 55165507305207724482286507786105534017502695201450008600445613919314314449558102869095297383390203179838101947361328721194138135121296905716893416988604101750574732740221655897446283966187851696875627254168385101725260520090280545426688527830319273258225117443008710679061214564879211008561213739870710432635107389710667474995190170150758138452418330637407882963613550976161665322986979409071043021112180095766934259345839016837887221216314873490897718310345402755238627201968341446055200740319997351278370765866149609805488473511049034387278010971503813878135889823254176995710460709052297236926692799801833378969942435034125913054216457981829676958359572489468613662422308732498668550936384846474734386699767820864362350340326959350722780179691093634973949717448584276098802100285235301989495593744836561100068620178697000616839621560189353663179621385895935 possible settings for the whole file
+this is a highly customisable file and can be useful if your colorblind
+
+changing the first 3 values to equal values will add a f.lux-isk effect rendering vitaflux useless as this runs outside games and is configurable and adjustable
+
+changing the 00 2F/0 47 at the end to FF FF/255 255 will add a thick white filter to the current filter
+
+this file should be 17 lines
+if only 16 lines exist then the 2 highest settings will be the same
+
+line 1 is the maximum brightness level
+setting all values in this line to 255/FF turns your system into a fairly good flashlight
+the values must be in hex not dec, i only included the dec number for people who are bad with hex to understand what FF means
+
+high power consuming games will lock the maximum brightness at line 5
+any lines above line 5 should be the highest brightness levels for games
+
+line 9 is the middle brightness level
+above line 9 should be the highest values
+below line 9 should be the lowest values
+
+line 17 is the lowest brightness level
+i recommend only changing the first 3 values for the best effect
+
+here is a example for the file:
+
+flashlight at maximum
+daylight for upper half
+night for lower half
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+CC CC EA D0 D8 CB C3 CB BB E2 E4 DF D6 CE D3 FA ED E6 2F 00 2F
+C9 C9 E6 D1 D9 CC C3 CB BC E2 E4 DF D6 CC D3 FA ED E6 2F 00 2F
+C5 C5 E1 D2 D9 CC C4 CD BE E2 E3 DF D7 CC D3 FA ED E6 2F 00 2F
+C3 C3 DF D3 DA CD C5 CD BE E2 E3 DF D6 CA D3 FA ED E6 2F 00 2F
+C1 C1 DC D3 DA CE C5 CD BE E3 E3 E0 D7 CA D3 FA ED E6 2F 00 2F
+BF BF DA D4 DB CE C6 CD BF E3 E3 E1 D7 CA D3 FA ED E6 2F 00 2F
+BD BD D7 D5 DB CF C6 CE C0 E4 E4 E1 D7 C8 D3 FA ED E6 2F 00 2F
+5B 5B 75 D5 DB CF C7 CE C0 E3 E3 E1 D8 C7 D3 FA ED E6 2F 00 2F
+59 59 72 D5 DB CF C8 CF C2 E3 E3 E1 D9 C7 D3 FA ED E6 2F 00 2F
+57 56 6F D6 DD D1 C7 CE C1 E4 E3 E2 D9 C6 D3 FA ED E6 2F 00 2F
+54 53 6B D7 DE D2 C8 CE C2 E4 E3 E2 D9 C3 D3 FA ED E6 2F 00 2F
+52 51 69 D6 DD D1 CA CF C3 E4 E3 E3 DA C2 D3 FA ED E6 2F 00 2F
+4F 4E 65 D7 DE D2 CB CF C5 E5 E3 E3 DA BF D3 FA ED E6 2F 00 2F
+4D 4C 62 D7 DD D2 CB D0 C6 E5 E1 E3 DA BD D3 FA ED E6 2F 00 2F
+49 48 5D D9 DF D5 CB CF C5 E5 E0 E4 DC B8 D4 FA ED E6 2F 00 2F
+02 00 12 DC E1 D8 D1 CF CD E6 D9 E3 CD 8C CB F0 9C F9 2F 00 2F
